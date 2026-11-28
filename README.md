@@ -7,12 +7,6 @@
 <a href="https://packagist.org/packages/erag/laravel-lang-sync-inertia"><img src="https://img.shields.io/packagist/dt/erag/laravel-lang-sync-inertia.svg?label=Downloads" alt="Total Downloads"></a>
 </p>
 
-<!-- saas-laravel:start -->
-
-> Sponsored by [SaaS Laravel](https://saas-laravel.com/?utm_source=github&utm_medium=readme&utm_campaign=laravel-lang-sync-inertia), a Laravel 13 starter kit for multi-tenant SaaS apps with a database per tenant.
-
-<!-- saas-laravel:end -->
-
 ## About Laravel Lang Sync Inertia
 
 Laravel Lang Sync Inertia is a lightweight package for sharing Laravel translation files with Inertia.js applications. It provides a simple way to make backend language files available inside Vue 3, React, and Svelte pages without manually passing translation props in every response.
